@@ -15,7 +15,7 @@ class AuthPage:
 
     def enter_phone_number(self, phone_number):
         wait = WebDriverWait(self.driver, timeout=10)
-        wait.until(EC.presence_of_element_located((self.phone_number))).send_keys(phone_number)
+        wait.until(EC.presence_of_element_located((self.phone_number))).send_keys("998909244704")
 
 
     def click_btn_next(self):
@@ -25,7 +25,7 @@ class AuthPage:
 
     def enter_password(self, password):
         wait = WebDriverWait(self.driver, timeout=10)
-        wait.until(EC.presence_of_element_located((self.password))).send_keys(password)
+        wait.until(EC.presence_of_element_located((self.password))).send_keys("Umida@123")
 
 
     def click_btn_submit(self):
